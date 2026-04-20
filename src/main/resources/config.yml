@@ -1,0 +1,17 @@
+max-npcs: 100
+skins:
+  folder: skins/
+default-skin: default_skin_name
+glow-settings:
+  enabled: true
+interactions:
+  - type: chat
+    response: "Hello! How can I help you?"
+storage:
+  type: yaml
+multilingual-support:
+  - language: German
+  - language: English
+  - language: French
+  - language: Spanish
+  - language: Italian
