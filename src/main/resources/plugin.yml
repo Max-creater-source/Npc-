@@ -1,0 +1,29 @@
+name: NPC+
+version: 1.0.0
+author: Maximilian Hirtzbruch
+main: com.npcplus.NPCPlus
+api-version: 1.20
+description: Advanced NPC Plugin with skins, dialogs, teleportation and more
+
+commands:
+  npc:
+    description: Main NPC command
+    usage: /npc [create|delete|list|skin|dialog|teleport|glow]
+    aliases: [n]
+  npcadmin:
+    description: Admin commands for NPC+
+    usage: /npcadmin reload
+
+permissions:
+  npcplus.create:
+    description: Permission to create NPCs
+    default: op
+  npcplus.delete:
+    description: Permission to delete NPCs
+    default: op
+  npcplus.admin:
+    description: Admin permission for NPC+
+    default: op
+  npcplus.interact:
+    description: Permission to interact with NPCs
+    default: true
